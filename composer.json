@@ -1,0 +1,47 @@
+{
+    "name": "moox/scopes",
+    "description": "Filament admin UI for managing Moox scopes (visibility boundaries).",
+    "keywords": [
+        "Moox",
+        "Laravel",
+        "Filament",
+        "scopes",
+        "multi-tenancy"
+    ],
+    "homepage": "https://moox.org/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Moox Developer",
+            "email": "dev@moox.org",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "moox/core": "5.3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Moox\\Scopes\\": "src"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Moox\\Scopes\\ScopesServiceProvider"
+            ]
+        },
+        "moox": {
+            "stability": "stable"
+        }
+    },
+    "prefer-stable": true,
+    "require-dev": {
+        "moox/devtools": "5.3.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
